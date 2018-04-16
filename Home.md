@@ -1,3 +1,3 @@
 Welcome to the ACMI_Assessment-java wiki!
 
-On-boarding exercise(process) for new & junior developers joining a new team.
+Outlines an on-boarding process(exercise) for new & junior developers joining a new team.
